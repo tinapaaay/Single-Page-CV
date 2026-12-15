@@ -20,14 +20,15 @@ This project was built as part of the [roadmap.sh Single-Page CV project](https:
 
 ## Live Demo
 
-Coming soon.
+[tinapaaay.github.io/Single-Page-CV](https://tinapaaay.github.io/Single-Page-CV/)
 
 ## Project Structure
 
 ```text
 Single-Page-CV/
 ├── favicon_io/            # Favicon files
-├── single-page-cv.html    # Main CV page
+├── index.html             # Main CV page
+├── single-page-cv.html    # Redirect from the old address
 ├── styles.css             # Page styles
 └── README.md              # Project documentation
 ```
@@ -36,7 +37,7 @@ Single-Page-CV/
 
 **Christine Joy Espiritu**
 
-* GitHub: [@tinapaay](https://github.com/tinapaay)
+* GitHub: [@tinapaaay](https://github.com/tinapaaay)
 
 ## Development guide
 
