@@ -14,7 +14,7 @@ Update experience, education, skills, and contact links in the HTML entry page; 
 
 ## Source map
 
-- [`single-page-cv.html`](../single-page-cv.html)
+- [`index.html`](../index.html)
 - [`styles.css`](../styles.css)
 
 ## Verification
